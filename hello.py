@@ -1,2 +1,1 @@
-print("Hello, Git!")
-test
+print("Hello from feature")
